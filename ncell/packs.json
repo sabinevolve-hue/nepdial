@@ -1,6 +1,6 @@
 {
  "source": "https://www.ncell.com.np/en/individual/packs-and-plans",
- "fetched": "2026-11-15T03:08Z",
+ "fetched": "2026-12-14T15:41Z",
  "tabs": [
   "Super Value Packs",
   "Ncell Saapati",
@@ -547,6 +547,23 @@
    },
    "web": "https://www.ncell.com.np/en/individual/data-and-voice/combo-6499/buy",
    "app": "https://ncellapp.ncell.com.np/D2dtNb"
+  },
+  {
+   "tab": "Data",
+   "section": "JioHotstar Pack",
+   "name": "Jiohotstar Pack",
+   "price": 399.0,
+   "validity": "30 Days",
+   "days": 30,
+   "data_gb": 5.0,
+   "data_text": "5GB",
+   "fup_gb": null,
+   "features": {
+    "Data": "5GB",
+    "OTT": "Jiohotstar"
+   },
+   "web": "https://www.ncell.com.np/en/individual/data-and-voice/jio-hotstar/buy",
+   "app": "https://ncellapp.ncell.com.np/uVCrxA"
   },
   {
    "tab": "Voice",
